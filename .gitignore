@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Env files (keep the examples)
+.env
+.env.*
+!.env.example
+
+# Build and test output
+dist/
+build/
+coverage/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python (agents/)
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Flutter (mobile/)
+.dart_tool/
+mobile/build/
