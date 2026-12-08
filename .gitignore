@@ -32,3 +32,6 @@ mobile/build/
 # CrewAI local storage (agents/)
 .crewai/
 .piptmp/
+
+# Local stand-in for the S3 bucket
+local-storage/
