@@ -59,7 +59,7 @@ The stack is fixed by the course brief: React web app, Flutter mobile app, Node 
 | jobs | userId, type (plan, repurpose, review), status, input, result, progress |
 | posts | userId, jobId, idea, hook, script, caption, hashtags, thumbnailIdeas, status |
 | calendarEntries | userId, postId, scheduledAt, reminderAt |
-| analyticsLogs | userId, postId, views, likes, comments, notes |
+| analyticsLogs | userId, postId, views, likes, comments, notes, loggedAt |
 | notes | userId, text, createdAt (from Flutter capture) |
 
 | Endpoint | Purpose |
