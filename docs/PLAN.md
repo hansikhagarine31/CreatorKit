@@ -57,7 +57,7 @@ The stack is fixed by the course brief: React web app, Flutter mobile app, Node 
 | users | email, passwordHash, niche, goal, platforms |
 | brandVoices | userId, tone, sample phrases, words to avoid |
 | jobs | userId, type (plan, repurpose, review), status, input, result, progress |
-| posts | userId, jobId, idea, hook, script, caption, hashtags, status |
+| posts | userId, jobId, idea, hook, script, caption, hashtags, thumbnailIdeas, status |
 | calendarEntries | userId, postId, scheduledAt, reminderAt |
 | analyticsLogs | userId, postId, views, likes, comments, notes |
 | notes | userId, text, createdAt (from Flutter capture) |
