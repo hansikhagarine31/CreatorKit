@@ -66,7 +66,7 @@ The stack is fixed by the course brief: React web app, Flutter mobile app, Node 
 | --- | --- |
 | POST /auth/register, /auth/login | Account and token |
 | PUT /profile | Save niche, goal and brand voice |
-| POST /jobs | Start a weekly plan or a repurpose job |
+| POST /jobs | Start a weekly plan, repurpose or weekly review job |
 | GET /jobs/:id | Poll job status and result |
 | GET, PATCH /calendar | List entries, move or edit a post |
 | POST /analytics | Log results for a post |
